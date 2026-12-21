@@ -1,0 +1,12 @@
+Day_1
+1. Annual_income
+2. Freight_charge
+3. Next_date
+4. Clock_angle
+
+Day_2
+1. Loan_approval
+2. Quadratic_equation
+3. Hotel_tarrif
+4. Rectangle_checker
+5. Smart_thermostat
