@@ -53,5 +53,7 @@ public class Next_date{
         }
 
         System.out.println(date+"-"+month+"-"+year);
+
+        sc.close();
     }
 }

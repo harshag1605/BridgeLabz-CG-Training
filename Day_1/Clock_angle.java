@@ -33,5 +33,7 @@ public class Clock_angle{
             angle = 360-angle;
         }
         System.out.println("Smaller hand angle is "+ angle);
+
+        sc.close();
     }
 }

@@ -48,5 +48,6 @@ public class Smart_thermostat{
                 System.out.println("Season: Winter  |  Temp: "+temp+" C  -> Mode: Fan Only");
             }
         }
+        sc.close();
     }
 }

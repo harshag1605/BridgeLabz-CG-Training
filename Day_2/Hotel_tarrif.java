@@ -56,5 +56,6 @@ public class Hotel_tarrif{
         }
         double total = nightly_rate * night;
         System.out.println("Nightly Rate : Rs"+nightly_rate+" . " + night+"-Night total: Rs"+total);
+        sc.close();
     }
 }

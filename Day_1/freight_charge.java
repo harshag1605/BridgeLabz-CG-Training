@@ -53,5 +53,7 @@ public class freight_charge{
         System.out.println("Heavy Fee(10%): "+heavy_fee);
         System.out.println("Hazard Escort Fee: "+ hazard_fee);
         System.out.println("Priority Total: "+ priority_total);
+
+        sc.close();
     }
 }

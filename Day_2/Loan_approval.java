@@ -43,5 +43,6 @@ public class Loan_approval{
         else{
             System.out.println("Loan Deciison: Manual Review");
         }
+        sc.close();
     }
 }

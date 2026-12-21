@@ -46,5 +46,7 @@ public class Annual_income{
         System.out.println("Cess(4%): "+ cess);
         System.out.println("Total tax: "+ total_tax);
         System.out.println("Take home: "+ take_home);
+
+        sc.close();
     }
 }

@@ -47,5 +47,6 @@ public class Quadratic_equation{
         else{
             System.out.println("Discriminant: "+ discriminant+" | Nature: No real root");
         }
+        sc.close();
     }
 }

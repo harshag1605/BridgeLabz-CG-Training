@@ -46,5 +46,6 @@ public class Rectangle_checker {
         else{
             System.out.println("Zones Overlap: "+overlap +" | "+"Overlap Area: "+area+" sq.m");
         }
+        sc.close();
     }
 }
