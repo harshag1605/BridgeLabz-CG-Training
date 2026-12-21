@@ -10,3 +10,11 @@ Day_2
 3. Hotel_tarrif
 4. Rectangle_checker
 5. Smart_thermostat
+
+Day_3
+1. Combined_access
+2. Universiry_ending_score
+3. Water_supply_meter
+4. Coin_change
+5. Train_arrival
+6. Parcel_delivery_priority
