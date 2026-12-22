@@ -18,3 +18,8 @@ Day_3
 4. Coin_change
 5. Train_arrival
 6. Parcel_delivery_priority
+
+Day_4
+1. Spiral_clockwise
+2. Floor_plan_rotator
+3. Saddle_point
