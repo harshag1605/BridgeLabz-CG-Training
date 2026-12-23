@@ -1,5 +1,6 @@
 package Day_5;
 
+
 // 7. Stock Price Single Buy-Then-Sell Best Profit
 // Scenario
 // Investor Neha reviews daily share prices across 6 trading days ([70, 15, 50, 30, 65, 40]). She may buy on one day 

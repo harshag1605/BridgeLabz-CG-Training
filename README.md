@@ -23,3 +23,10 @@ Day_4
 1. Spiral_clockwise
 2. Floor_plan_rotator
 3. Saddle_point
+
+Day_5
+1. Pascal_triangle
+2. Best_unbroken_streak
+3. Grid_row_zero_cleaner
+4. Sell_buy_stock
+5. Longest_consecutive_length
